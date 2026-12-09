@@ -1,4 +1,4 @@
-![Charles Vosburgh — Security Researcher, Linux Kernel Contributor, and Builder](assets/profile-header.png)
+![Charles Vosburgh — 59 public CVEs, 20 repository GHSAs, 4 accepted Linux fixes, 66 public research cases](assets/profile-header.png)
 
 I investigate how software crosses trust boundaries—and build tools that make security research more practical, accountable, and useful.
 
@@ -11,16 +11,18 @@ My research spans authorization failures, sandbox escapes, parsers and deseriali
 ## Security research
 
 <!-- public-research:begin -->
-**59 distinct public cases · 54 CVEs · 18 repository GHSAs · 4 accepted Linux mainline fixes.**
+**66 distinct public cases · 59 CVEs · 20 repository GHSAs · 4 accepted Linux mainline fixes.**
 
 Linux credit: 2 authored patches, 2 Reported-by fixes, 18 verified stable backports. CVE/GHSA aliases share a case rather than adding to the case count.
 
-Public evidence checked 2026-11-14. [Case inventory and source/role metadata](https://github.com/the-vibe-dev/CVE-GHSA/blob/main/data/public-research.json). Additional unassigned upstream reports remain separate.
+Public evidence checked 2026-12-08. [Case inventory and source/role metadata](https://github.com/the-vibe-dev/CVE-GHSA/blob/main/data/public-research.json). Additional unassigned upstream reports remain separate.
 <!-- public-research:end -->
 
-I've contributed research affecting projects including **Apache HTTP Server, Apache Fory, Apache OFBiz, vm2, PyJWT, TypeBox, isomorphic-git, fast-xml-parser, launch-editor, libheif, KEDA, and Yamcs**, alongside WordPress plugins and payment integrations. My additional public upstream work includes reported issues in **libucl** and **cert-manager**, with fixes merged upstream.
+I've contributed research affecting projects including **Apache HTTP Server, Apache Fory, Apache OFBiz, Apache Solr, Axios, OpenID Connect Generic, vm2, PyJWT, TypeBox, isomorphic-git, fast-xml-parser, launch-editor, libheif, KEDA, and Yamcs**, alongside WordPress plugins and payment integrations. My additional public upstream work includes reported issues in **libucl** and **cert-manager**, with fixes merged upstream.
 
 In cert-manager, my report led to a merged fix enforcing ownership of the Secret used for a Certificate's next private key. [PR #9224](https://github.com/cert-manager/cert-manager/pull/9224) credits me as reporter; `wallrj` authored the fix. [Read the technical write-up](https://github.com/the-vibe-dev/CVE-GHSA/tree/main/findings/cert-manager-9224_Next-Private-Key-Ownership/).
+
+Recent reports cover [Apache Solr's authorization boundary](https://github.com/the-vibe-dev/CVE-GHSA/tree/main/findings/CVE-2026-48963_Apache-Solr/), [Axios's direct-request proxy behavior](https://github.com/the-vibe-dev/CVE-GHSA/tree/main/findings/GHSA-wwgw-vggh-5g74_Axios/), and [OpenID Connect account linking](https://github.com/the-vibe-dev/CVE-GHSA/tree/main/findings/GHSA-j5hg-4fgw-54f9_OpenID-Connect-Generic/).
 
 | Portfolio | What you'll find |
 |---|---|
